@@ -1,201 +1,198 @@
-                                 Apache License
-                           Version 2.0, January 2004
-                        http://www.apache.org/licenses/
+/* All Motorcycles Parts Shop - Single-file React component (default export) Tailwind CSS utility classes are used for styling. This file is ready to drop into a Create React App / Vite React project or preview in an online React playground that supports Tailwind.
 
-   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
+How to use:
 
-   1. Definitions.
+1. Ensure Tailwind CSS is configured in your project. (See https://tailwindcss.com/docs/guides)
 
-      "License" shall mean the terms and conditions for use, reproduction,
-      and distribution as defined by Sections 1 through 9 of this document.
 
-      "Licensor" shall mean the copyright owner or entity authorized by
-      the copyright owner that is granting the License.
+2. Replace placeholders (LOGO_URL, product images, contact numbers, email) with your real values.
 
-      "Legal Entity" shall mean the union of the acting entity and all
-      other entities that control, are controlled by, or are under common
-      control with that entity. For the purposes of this definition,
-      "control" means (i) the power, direct or indirect, to cause the
-      direction or management of such entity, whether by contract or
-      otherwise, or (ii) ownership of fifty percent (50%) or more of the
-      outstanding shares, or (iii) beneficial ownership of such entity.
 
-      "You" (or "Your") shall mean an individual or Legal Entity
-      exercising permissions granted by this License.
+3. Deploy to Netlify / Vercel / GitHub Pages.
 
-      "Source" form shall mean the preferred form for making modifications,
-      including but not limited to software source code, documentation
-      source, and configuration files.
 
-      "Object" form shall mean any form resulting from mechanical
-      transformation or translation of a Source form, including but
-      not limited to compiled object code, generated documentation,
-      and conversions to other media types.
 
-      "Work" shall mean the work of authorship, whether in Source or
-      Object form, made available under the License, as indicated by a
-      copyright notice that is included in or attached to the work
-      (an example is provided in the Appendix below).
+Features included:
 
-      "Derivative Works" shall mean any work, whether in Source or Object
-      form, that is based on (or derived from) the Work and for which the
-      editorial revisions, annotations, elaborations, or other modifications
-      represent, as a whole, an original work of authorship. For the purposes
-      of this License, Derivative Works shall not include works that remain
-      separable from, or merely link (or bind by name) to the interfaces of,
-      the Work and Derivative Works thereof.
+Header with logo and navigation
 
-      "Contribution" shall mean any work of authorship, including
-      the original version of the Work and any modifications or additions
-      to that Work or Derivative Works thereof, that is intentionally
-      submitted to Licensor for inclusion in the Work by the copyright owner
-      or by an individual or Legal Entity authorized to submit on behalf of
-      the copyright owner. For the purposes of this definition, "submitted"
-      means any form of electronic, verbal, or written communication sent
-      to the Licensor or its representatives, including but not limited to
-      communication on electronic mailing lists, source code control systems,
-      and issue tracking systems that are managed by, or on behalf of, the
-      Licensor for the purpose of discussing and improving the Work, but
-      excluding communication that is conspicuously marked or otherwise
-      designated in writing by the copyright owner as "Not a Contribution."
+Hero section with CTA buttons (Catalogue + Contact)
 
-      "Contributor" shall mean Licensor and any individual or Legal Entity
-      on behalf of whom a Contribution has been received by Licensor and
-      subsequently incorporated within the Work.
+Products grid with "Commander" (opens email contact) buttons
 
-   2. Grant of Copyright License. Subject to the terms and conditions of
-      this License, each Contributor hereby grants to You a perpetual,
-      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
-      copyright license to reproduce, prepare Derivative Works of,
-      publicly display, publicly perform, sublicense, and distribute the
-      Work and such Derivative Works in Source or Object form.
+"Why choose us" section
 
-   3. Grant of Patent License. Subject to the terms and conditions of
-      this License, each Contributor hereby grants to You a perpetual,
-      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
-      (except as stated in this section) patent license to make, have made,
-      use, offer to sell, sell, import, and otherwise transfer the Work,
-      where such license applies only to those patent claims licensable
-      by such Contributor that are necessarily infringed by their
-      Contribution(s) alone or by combination of their Contribution(s)
-      with the Work to which such Contribution(s) was submitted. If You
-      institute patent litigation against any entity (including a
-      cross-claim or counterclaim in a lawsuit) alleging that the Work
-      or a Contribution incorporated within the Work constitutes direct
-      or contributory patent infringement, then any patent licenses
-      granted to You under this License for that Work shall terminate
-      as of the date such litigation is filed.
+Contact section with addresses for London & Florida
 
-   4. Redistribution. You may reproduce and distribute copies of the
-      Work or Derivative Works thereof in any medium, with or without
-      modifications, and in Source or Object form, provided that You
-      meet the following conditions:
+Footer with social links
 
-      (a) You must give any other recipients of the Work or
-          Derivative Works a copy of this License; and
 
-      (b) You must cause any modified files to carry prominent notices
-          stating that You changed the files; and
+Notes:
 
-      (c) You must retain, in the Source form of any Derivative Works
-          that You distribute, all copyright, patent, trademark, and
-          attribution notices from the Source form of the Work,
-          excluding those notices that do not pertain to any part of
-          the Derivative Works; and
+Commander buttons now open the default email client using mailto: with product details.
 
-      (d) If the Work includes a "NOTICE" text file as part of its
-          distribution, then any Derivative Works that You distribute must
-          include a readable copy of the attribution notices contained
-          within such NOTICE file, excluding those notices that do not
-          pertain to any part of the Derivative Works, in at least one
-          of the following places: within a NOTICE text file distributed
-          as part of the Derivative Works; within the Source form or
-          documentation, if provided along with the Derivative Works; or,
-          within a display generated by the Derivative Works, if and
-          wherever such third-party notices normally appear. The contents
-          of the NOTICE file are for informational purposes only and
-          do not modify the License. You may add Your own attribution
-          notices within Derivative Works that You distribute, alongside
-          or as an addendum to the NOTICE text from the Work, provided
-          that such additional attribution notices cannot be construed
-          as modifying the License.
+To change the default contact display, edit the contact block below. */
 
-      You may add Your own copyright statement to Your modifications and
-      may provide additional or different license terms and conditions
-      for use, reproduction, or distribution of Your modifications, or
-      for any such Derivative Works as a whole, provided Your use,
-      reproduction, and distribution of the Work otherwise complies with
-      the conditions stated in this License.
 
-   5. Submission of Contributions. Unless You explicitly state otherwise,
-      any Contribution intentionally submitted for inclusion in the Work
-      by You to the Licensor shall be under the terms and conditions of
-      this License, without any additional terms or conditions.
-      Notwithstanding the above, nothing herein shall supersede or modify
-      the terms of any separate license agreement you may have executed
-      with Licensor regarding such Contributions.
+import React from "react";
 
-   6. Trademarks. This License does not grant permission to use the trade
-      names, trademarks, service marks, or product names of the Licensor,
-      except as required for reasonable and customary use in describing the
-      origin of the Work and reproducing the content of the NOTICE file.
+const LOGO_URL = "https://images.unsplash.com/photo-1516574187841-cb9cc2ca948b?q=80&w=400&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder"; // Replace with your logo
 
-   7. Disclaimer of Warranty. Unless required by applicable law or
-      agreed to in writing, Licensor provides the Work (and each
-      Contributor provides its Contributions) on an "AS IS" BASIS,
-      WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or
-      implied, including, without limitation, any warranties or conditions
-      of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A
-      PARTICULAR PURPOSE. You are solely responsible for determining the
-      appropriateness of using or redistributing the Work and assume any
-      risks associated with Your exercise of permissions under this License.
+const CONTACT = { addressPrimary: "Londres, Grande-Bretagne", addressSecondary: "Floride, USA (zone de livraison)", email: "allmotorcyclespartsshop@gmail.com", };
 
-   8. Limitation of Liability. In no event and under no legal theory,
-      whether in tort (including negligence), contract, or otherwise,
-      unless required by applicable law (such as deliberate and grossly
-      negligent acts) or agreed to in writing, shall any Contributor be
-      liable to You for damages, including any direct, indirect, special,
-      incidental, or consequential damages of any character arising as a
-      result of this License or out of the use or inability to use the
-      Work (including but not limited to damages for loss of goodwill,
-      work stoppage, computer failure or malfunction, or any and all
-      other commercial damages or losses), even if such Contributor
-      has been advised of the possibility of such damages.
+const PRODUCTS = [ { id: 1, title: "Filtre à air performance", price: "€29.99", img: "https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder", desc: "Filtre haute performance compatible avec la plupart des roadsters.", }, { id: 2, title: "Kit plaquettes de frein", price: "€49.50", img: "https://images.unsplash.com/photo-1517705008120-1a4d9a1b6a7d?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder", desc: "Plaquettes résistantes à haute température pour freinage optimal.", }, { id: 3, title: "Rétroviseurs universels", price: "€19.00", img: "https://images.unsplash.com/photo-1542223616-72b9a2e7e40f?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder", desc: "Rétroviseurs adaptés aux roadsters et customs.", }, ];
 
-   9. Accepting Warranty or Additional Liability. While redistributing
-      the Work or Derivative Works thereof, You may choose to offer,
-      and charge a fee for, acceptance of support, warranty, indemnity,
-      or other liability obligations and/or rights consistent with this
-      License. However, in accepting such obligations, You may act only
-      on Your own behalf and on Your sole responsibility, not on behalf
-      of any other Contributor, and only if You agree to indemnify,
-      defend, and hold each Contributor harmless for any liability
-      incurred by, or claims asserted against, such Contributor by reason
-      of your accepting any such warranty or additional liability.
+function MailButton({ email, subject, label }) { const link = mailto:${email}?subject=${encodeURIComponent(subject)}; return ( <a
+href={link}
+target="_blank"
+rel="noopener noreferrer"
+className="inline-flex items-center gap-2 bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded-lg shadow"
+> {label} </a> ); }
 
-   END OF TERMS AND CONDITIONS
+export default function App() { return ( <div className="min-h-screen bg-gray-50 text-gray-800"> <header className="bg-white shadow"> <div className="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between"> <div className="flex items-center gap-3"> <img src={LOGO_URL} alt="Logo" className="w-12 h-12 rounded-md object-cover" /> <div> <h1 className="text-xl font-bold">All Motorcycles Parts Shop</h1> <p className="text-sm text-gray-500">Pièces et accessoires moto — Londres • Livraison Floride & Europe</p> </div> </div> <nav className="hidden md:flex items-center gap-6"> <a href="#produits" className="hover:text-blue-600">Produits</a> <a href="#pourquoi" className="hover:text-blue-600">Pourquoi nous choisir</a> <a href="#contact" className="hover:text-blue-600">Contact</a> <a href={mailto:${CONTACT.email}} className="inline-flex items-center gap-2 bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded-lg shadow">Contactez-nous</a> </nav> </div> </header>
 
-   APPENDIX: How to apply the Apache License to your work.
+<main className="max-w-6xl mx-auto px-6 py-10">
+    {/* Hero */}
+    <section className="grid md:grid-cols-2 gap-8 items-center">
+      <div>
+        <h2 className="text-3xl md:text-4xl font-extrabold leading-tight">Pièces & accessoires moto de qualité<br className="hidden sm:inline" />Livraison rapide en Europe et en Floride</h2>
+        <p className="mt-4 text-gray-600">Retrouvez des pièces fiables pour entretenir et améliorer votre moto. Commandez facilement via email ou utilisez notre formulaire de contact.</p>
+        <div className="mt-6 flex flex-wrap gap-3">
+          <a href="#produits" className="inline-block px-5 py-3 bg-blue-600 text-white rounded-lg shadow">Découvrir nos produits</a>
+          <MailButton email={CONTACT.email} subject="Commande - Informations" label="Commander" />
+        </div>
+        <div className="mt-6 text-sm text-gray-500">Siège à Londres — Expédition fiable vers la Floride et l'Europe.</div>
+      </div>
+      <div className="rounded-xl overflow-hidden shadow-lg">
+        <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?q=80&w=1400&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="Moto" className="w-full h-64 object-cover" />
+      </div>
+    </section>
 
-      To apply the Apache License to your work, attach the following
-      boilerplate notice, with the fields enclosed by brackets "[]"
-      replaced with your own identifying information. (Don't include
-      the brackets!)  The text should be enclosed in the appropriate
-      comment syntax for the file format. We also recommend that a
-      file or class name and description of purpose be included on the
-      same "printed page" as the copyright notice for easier
-      identification within third-party archives.
+    {/* Products */}
+    <section id="produits" className="mt-12">
+      <h3 className="text-2xl font-bold">Nos produits phares</h3>
+      <p className="text-gray-600 mt-2">Qualité testée — Description claire — Commande facile</p>
 
-   Copyright [yyyy] [name of copyright owner]
+      <div className="mt-6 grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        {PRODUCTS.map((p) => (
+          <article key={p.id} className="bg-white rounded-xl shadow p-4 flex flex-col">
+            <img src={p.img} alt={p.title} className="w-full h-40 object-cover rounded-md" />
+            <div className="mt-4 flex-1">
+              <h4 className="font-semibold">{p.title}</h4>
+              <p className="text-sm text-gray-500 mt-1">{p.desc}</p>
+            </div>
+            <div className="mt-4 flex items-center justify-between">
+              <div className="text-lg font-bold">{p.price}</div>
+              <a href={`mailto:${CONTACT.email}?subject=${encodeURIComponent(`Commande: ${p.title} (ID:${p.id})`)}&body=${encodeURIComponent(`Bonjour,
 
-   Licensed under the Apache License, Version 2.0 (the "License");
-   you may not use this file except in compliance with the License.
-   You may obtain a copy of the License at
+Je souhaite commander le produit ci-dessous:
 
-       http://www.apache.org/licenses/LICENSE-2.0
+Titre: ${p.title} ID: ${p.id} Prix: ${p.price}
 
-   Unless required by applicable law or agreed to in writing, software
-   distributed under the License is distributed on an "AS IS" BASIS,
-   WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
-   See the License for the specific language governing permissions and
-   limitations under the License.
+Merci de me confirmer la disponibilité et les frais de livraison.
+
+Cordialement,)}} target="_blank" rel="noopener noreferrer" className="px-4 py-2 bg-blue-600 text-white rounded-lg">Commander</a> </div> </article> ))} </div> </section>
+
+{/* Why choose us */}
+    <section id="pourquoi" className="mt-12 bg-white rounded-xl shadow p-6">
+      <h3 className="text-2xl font-bold">Pourquoi choisir All Motorcycles Parts Shop ?</h3>
+      <div className="mt-4 grid sm:grid-cols-2 gap-4">
+        <div className="flex gap-3 items-start">
+          <div className="p-3 bg-blue-50 rounded-lg">
+            <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" d="M12 6v6l4 2" />
+            </svg>
+          </div>
+          <div>
+            <h4 className="font-semibold">Livraison rapide</h4>
+            <p className="text-sm text-gray-600">Expédition depuis Londres, options express vers la Floride.</p>
+          </div>
+        </div>
+
+        <div className="flex gap-3 items-start">
+          <div className="p-3 bg-blue-50 rounded-lg">
+            <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" d="M12 8c-1.657 0-3 1.343-3 3v3h6v-3c0-1.657-1.343-3-3-3zM12 2v2" />
+            </svg>
+          </div>
+          <div>
+            <h4 className="font-semibold">Produits de qualité</h4>
+            <p className="text-sm text-gray-600">Sélection rigoureuse pour performance et durabilité.</p>
+          </div>
+        </div>
+
+        <div className="flex gap-3 items-start">
+          <div className="p-3 bg-blue-50 rounded-lg">
+            <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" d="M3 7h18M3 12h18M3 17h18" />
+            </svg>
+          </div>
+          <div>
+            <h4 className="font-semibold">Support client</h4>
+            <p className="text-sm text-gray-600">Disponible via email pour conseils et assistance.</p>
+          </div>
+        </div>
+
+        <div className="flex gap-3 items-start">
+          <div className="p-3 bg-blue-50 rounded-lg">
+            <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" d="M12 11c0-1.657 1.343-3 3-3h4" />
+            </svg>
+          </div>
+          <div>
+            <h4 className="font-semibold">Couverture internationale</h4>
+            <p className="text-sm text-gray-600">Nous expédions en Europe et en Floride pour mieux vous servir.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    {/* Contact */}
+    <section id="contact" className="mt-12 bg-white rounded-xl shadow p-6">
+      <h3 className="text-2xl font-bold">Contact</h3>
+      <div className="mt-4 grid md:grid-cols-2 gap-6">
+        <div>
+          <h4 className="font-semibold">Adresse principale</h4>
+          <p className="text-gray-600">{CONTACT.addressPrimary}</p>
+
+          <h4 className="font-semibold mt-4">Zone de livraison</h4>
+          <p className="text-gray-600">{CONTACT.addressSecondary}</p>
+
+          <h4 className="font-semibold mt-4">Email</h4>
+          <p className="text-gray-600"><a href={`mailto:${CONTACT.email}`} className="text-blue-600">{CONTACT.email}</a></p>
+
+        </div>
+        <div>
+          <h4 className="font-semibold">Envoyez-nous un message</h4>
+          <form className="mt-3 grid gap-3">
+            <input className="px-4 py-2 border rounded" placeholder="Nom" />
+            <input className="px-4 py-2 border rounded" placeholder="Email" />
+            <textarea className="px-4 py-2 border rounded" rows={4} placeholder="Message" />
+            <button type="button" className="px-4 py-2 bg-blue-600 text-white rounded">Envoyer</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer className="bg-white mt-12 border-t">
+    <div className="max-w-6xl mx-auto px-6 py-6 flex flex-col md:flex-row items-center justify-between gap-4">
+      <div className="flex items-center gap-3">
+        <img src={LOGO_URL} alt="Logo" className="w-10 h-10 rounded-md object-cover" />
+        <div>
+          <div className="font-semibold">All Motorcycles Parts Shop</div>
+          <div className="text-sm text-gray-500">© {new Date().getFullYear()} All Motorcycles Parts Shop</div>
+        </div>
+      </div>
+      <div className="flex items-center gap-4">
+        <a href="#" className="text-gray-500 hover:text-blue-600">Facebook</a>
+        <a href="#" className="text-gray-500 hover:text-blue-600">Instagram</a>
+        <a href={`mailto:${CONTACT.email}`} className="text-gray-500 hover:text-blue-600">Email</a>
+      </div>
+    </div>
+  </footer>
+</div>
+
+); }
+
